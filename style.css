@@ -71,6 +71,7 @@ a {
     width: 48px;
     height: 48px;
     object-fit: contain;
+    filter: drop-shadow(0 0 12px rgba(98, 244, 255, 0.55));
 }
 
 .brand-text {
@@ -126,7 +127,7 @@ a {
     position: absolute;
     inset: 0;
     background: linear-gradient(120deg, rgba(7, 10, 16, 0.9), rgba(7, 10, 16, 0.4)),
-        url("Gambar Luar kedai.png") center/cover;
+        url("store-front.jpg") center/cover;
     opacity: 0.18;
 }
 
@@ -272,6 +273,7 @@ a {
     width: 100%;
     height: auto;
     margin-bottom: 16px;
+    filter: drop-shadow(0 0 22px rgba(98, 244, 255, 0.65));
 }
 
 .logo-card p {
@@ -332,6 +334,37 @@ a {
     max-width: 420px;
 }
 
+.social-proof {
+    padding: 40px 0 20px;
+}
+
+.proof-inner {
+    display: grid;
+    gap: 24px;
+}
+
+.proof-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.proof-card {
+    border: 1px solid var(--stroke);
+    border-radius: 18px;
+    padding: 18px;
+    background: rgba(12, 19, 32, 0.85);
+    box-shadow: var(--shadow);
+    color: var(--muted);
+}
+
+.proof-card span {
+    display: block;
+    margin-top: 10px;
+    color: var(--text);
+    font-weight: 600;
+}
+
 .showcase {
     padding: 40px 0;
 }
@@ -358,6 +391,35 @@ a {
 
 .services {
     padding: 50px 0;
+}
+
+.featured-services {
+    margin-bottom: 30px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.featured-card {
+    border-radius: 18px;
+    padding: 18px;
+    border: 1px solid var(--stroke);
+    background: rgba(12, 19, 32, 0.85);
+    box-shadow: var(--shadow);
+}
+
+.featured-card .price {
+    margin-top: 10px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.highlight-card {
+    border-color: rgba(131, 255, 122, 0.45);
+    box-shadow: 0 20px 50px rgba(131, 255, 122, 0.12);
 }
 
 .service-groups {
@@ -467,6 +529,24 @@ a {
     width: 100%;
     height: 300px;
     object-fit: cover;
+}
+
+.guarantee {
+    padding: 30px 0;
+}
+
+.guarantee-inner {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.guarantee-card {
+    border: 1px solid var(--stroke);
+    border-radius: 18px;
+    padding: 18px;
+    background: rgba(12, 19, 32, 0.85);
+    box-shadow: var(--shadow);
 }
 
 .process {
@@ -637,18 +717,6 @@ a {
     font-weight: 600;
 }
 
-.map-wrap {
-    margin-top: 24px;
-}
-
-.map-wrap iframe {
-    width: 100%;
-    min-height: 280px;
-    border: none;
-    border-radius: 20px;
-    filter: grayscale(10%) contrast(1.05);
-}
-
 .faq {
     padding: 40px 0 70px;
 }
@@ -687,7 +755,10 @@ a {
     .price-inner,
     .showcase-inner,
     .parts-inner,
-    .process-show {
+    .process-show,
+    .proof-grid,
+    .featured-grid,
+    .guarantee-inner {
         grid-template-columns: 1fr;
     }
 
@@ -752,7 +823,10 @@ a {
 .process-visual,
 .contact-card,
 .contact-cta,
-.faq-item {
+.faq-item,
+.proof-card,
+.featured-card,
+.guarantee-card {
     animation: fadeUp 0.8s ease both;
 }
 
